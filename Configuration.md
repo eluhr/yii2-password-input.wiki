@@ -1,5 +1,3 @@
-# Configuration
-
 ### rules
 
 A multidimensional array of rules which will be used in the widget. These rules are not used in any form in model validation. They are used exclusively in the display of this widget.
