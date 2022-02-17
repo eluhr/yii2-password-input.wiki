@@ -5,8 +5,8 @@ Example usage
 ```javascript
 $("#password-input-1").on("toggleVisibility", function(event, data) {
   // data = {
-  //    newVisibility: newVisibility, 
-  //    oldVisibility: oldVisibility
+  //    newVisibility: 0 or 1, 
+  //    oldVisibility: 0 or 1
   //}
   $("#password-input-2 + .input-group-btn > .password-input-toggle-button").trigger('click');
 })
